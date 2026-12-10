@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retailer call console</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f3;--panel:#fff;--ink:#14212b;--mute:#5d6b76;--line:#d8dee3;--teal:#0b5c6b;--tealbg:#e3f0f2;--gold:#c98f00;--goldbg:#fdf3d4;--ok:#2e7d4f;--okbg:#e4f3ea;--bad:#b3372c;--badbg:#fbe9e6;--lvl:0}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 "Instrument Sans","Noto Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.app{display:grid;grid-template-columns:270px minmax(0,1fr) 400px;height:100vh}
+.col{background:var(--panel);display:flex;flex-direction:column;min-height:0;min-width:0}
+.col+.col{border-left:1px solid var(--line)}
+.pad{padding:18px;overflow:auto}
+h1{font-size:17px;margin:0 0 2px;font-weight:600}h2{font-size:13px;margin:18px 0 6px;font-weight:600;color:var(--mute)}
+.sub{color:var(--mute);font-size:13px;margin:0}
+label{display:block;font-size:13px;color:var(--mute);margin:14px 0 4px}
+select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.btn{border:0;border-radius:8px;padding:10px 14px;font-weight:600;cursor:pointer;background:var(--teal);color:#fff;width:100%;margin-top:16px}
+.btn.end{background:var(--bad)}.btn:disabled{opacity:.45;cursor:default}
+.chk{display:flex;gap:8px;align-items:center;margin-top:14px;font-size:14px}
+.hint{font-size:13px;margin-top:10px;padding:8px 10px;border-radius:8px;background:var(--goldbg);color:#6b4b00}
+.call .head{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line)}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;padding:4px 10px;border-radius:99px;background:var(--bg)}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--mute)}
+[data-state=listening] .chip i{background:var(--gold);animation:pulse 1s infinite}
+[data-state=thinking] .chip i{background:var(--teal);animation:pulse .6s infinite}
+[data-state=speaking] .chip i{background:var(--ok)}
+@keyframes pulse{50%{opacity:.25}}
+.log{flex:1;overflow:auto;padding:20px;display:flex;flex-direction:column;gap:14px;background:var(--bg)}
+.empty{margin:auto;max-width:340px;text-align:center;color:var(--mute)}
+.msg{max-width:78%;padding:10px 14px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.agent{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px}
+.msg.you{align-self:flex-end;background:var(--teal);color:#fff;border-bottom-right-radius:4px}
+.meta{display:block;margin-top:6px;font-size:12px;color:var(--mute);white-space:normal}
+.you .meta{color:#bfe0e5}
+.meta button{border:0;background:none;padding:0;margin-right:10px;color:var(--teal);cursor:pointer;font-weight:600}
+.meta .warn{color:#8a5d00}
+.dock{border-top:1px solid var(--line);padding:14px 20px 18px}
+.err{background:var(--badbg);color:var(--bad);padding:8px 12px;border-radius:8px;font-size:14px;margin-bottom:10px}
+.mic{display:flex;align-items:center;gap:14px}
+#mic{width:64px;height:64px;border-radius:50%;border:0;background:var(--teal);color:#fff;cursor:pointer;flex:none;display:grid;place-items:center;box-shadow:0 0 0 calc(var(--lvl)*26px) rgba(11,92,107,.18);transition:box-shadow .08s}
+[data-state=listening] #mic{background:var(--gold)}
+#mic:disabled{background:#9db3b9;cursor:default}
+#mic svg{width:26px;height:26px;fill:currentColor}
+.say{flex:1;font-size:14px;color:var(--mute)}
+.typed{display:flex;gap:8px;margin-top:12px}
+.typed input{flex:1;padding:9px 12px;border:1px solid var(--line);border-radius:8px}
+.typed button{padding:0 16px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+.tabs{display:flex;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{flex:1;border:0;background:none;padding:12px 8px;cursor:pointer;color:var(--mute);font-weight:500;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--teal);border-color:var(--teal);font-weight:600}
+.tabs b{font-weight:600;background:var(--tealbg);color:var(--teal);border-radius:99px;padding:0 7px;margin-left:4px;font-size:12px}
+dl{display:grid;grid-template-columns:130px 1fr;gap:8px 12px;margin:0}dt{color:var(--mute);font-size:13px}dd{margin:0;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;background:var(--tealbg);color:var(--teal);margin:0 4px 4px 0}
+.tag.ok{background:var(--okbg);color:var(--ok)}.tag.bad{background:var(--badbg);color:var(--bad)}.tag.gold{background:var(--goldbg);color:#6b4b00}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--mute);font-weight:500}td,th{padding:6px 6px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+tr.low td{color:var(--bad)}.num{text-align:right}
+.card{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:10px}
+.card b{display:block}
+details{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:8px;font-size:13px}
+summary{cursor:pointer}pre{margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;max-height:240px;overflow:auto;background:var(--bg);padding:8px;border-radius:6px}
+.placed{background:var(--okbg);color:var(--ok);padding:10px 12px;border-radius:8px;margin-bottom:12px;font-weight:600}
+.none{color:var(--mute)}
+@media (max-width:1000px){.app{display:block;height:auto}.col+.col{border:0;border-top:1px solid var(--line)}.log{min-height:50vh;max-height:60vh}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-state="idle">
+<div class="app">
+  <aside class="col"><div class="pad">
+    <h1>Retailer call console</h1>
+    <p class="sub">Pick a retailer and start a call. You can speak or type.</p>
+    <label for="ret">Retailer</label><select id="ret"><option>Loading…</option></select>
+    <label for="lang">Call language</label><select id="lang"></select>
+    <div class="hint" id="langhint" hidden></div>
+    <label class="chk"><input type="checkbox" id="hf" checked> Listen again after the agent speaks</label>
+    <button class="btn" id="go" disabled>Start call</button>
+    <h2>Setup</h2><p class="sub" id="cfg"></p>
+  </div></aside>
+
+  <main class="col call">
+    <div class="head"><strong id="title">No call</strong><span class="chip"><i></i><span id="st">Idle</span></span></div>
+    <div class="log" id="log"><div class="empty" id="empty">Choose a retailer on the left. The agent greets in their preferred language, and every reply shows as text and plays as voice.</div></div>
+    <div class="dock">
+      <div class="err" id="err" role="alert" hidden></div>
+      <div class="mic">
+        <button id="mic" disabled aria-label="Speak"><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V22h2v-3.08A7 7 0 0 0 19 12z"/></svg></button>
+        <div class="say" id="say">Start a call to talk to the agent.</div>
+      </div>
+      <form class="typed" id="tf"><input id="ti" placeholder="Or type what the retailer says" autocomplete="off" disabled><button disabled>Send</button></form>
+    </div>
+  </main>
+
+  <aside class="col">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="pad" id="panel"></div>
+  </aside>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const S={cfg:null,rets:[],rid:null,ctx:null,inCall:false,state:'idle',tools:[],order:null,placed:null,turn:0,tab:'profile',
+  gen:0,wantListen:false,stream:null,an:null,rec:null,chunks:[],heard:false,sendIt:false,t0:0,last:0,skip:false,msgs:[]};
+const player=new Audio();
+const SILENT='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+const esc=v=>String(v??'—').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const inr=v=>v==null?'—':'₹'+Number(v).toLocaleString('en-IN');
+const STATES={idle:'Idle',ready:'Your turn',listening:'Listening…',thinking:'Thinking…',speaking:'Agent speaking'};
+
+async function api(path,opt={}){
+  const o={method:opt.body||opt.json?'POST':'GET'};
+  if(opt.json){o.headers={'Content-Type':'application/json'};o.body=JSON.stringify(opt.json)}
+  else if(opt.body)o.body=opt.body;
+  const r=await fetch(path,o);
+  if(!r.ok&&r.status!==200)throw new Error(path+' → HTTP '+r.status);
+  return r.json();
+}
+function setState(s){
+  S.state=s;document.body.dataset.state=s;$('#st').textContent=STATES[s]||s;
+  const live=S.inCall;
+  $('#mic').disabled=!live||s==='thinking';$('#ti').disabled=!live;$('#tf button').disabled=!live;
+  $('#say').textContent=!live?'Start a call to talk to the agent.':s==='listening'?'Speak now. It sends after you pause, or tap to send.':s==='speaking'?'Tap the mic to skip and speak.':s==='thinking'?'Working on the reply…':'Tap the mic to speak, or type below.';
+}
+function showErr(m){const e=$('#err');e.hidden=!m;e.textContent=m||''}
+
+/* ---------- setup ---------- */
+async function init(){
+  try{
+    const [c,r]=await Promise.all([api('/api/config'),api('/api/retailers')]);
+    S.cfg=c;S.rets=r.retailers;
+    $('#lang').innerHTML='<option value="auto">Auto (retailer profile + detect)</option>'+c.languages.map(l=>`<option value="${l.key}">${esc(l.name)} · ${esc(l.native)}${l.voice?'':' (text only)'}</option>`).join('');
+    $('#ret').innerHTML='<option value="">Select a retailer…</option>'+S.rets.map(x=>`<option value="${esc(x.id)}">${esc(x.id)} · ${esc(x.name)} — ${esc(x.language)}${x.dnc?' (Do not call)':''}</option>`).join('');
+    $('#cfg').textContent=`STT ${c.stt_model} · TTS ${c.tts_model} (${c.tts_speaker}) · server time ${r.server_time}`;
+    if(!c.sarvam_key)showErr('SARVAM_API_KEY is missing in .env. Voice will not work until it is set.');
+  }catch(e){showErr('Could not load data: '+e.message)}
+  renderTabs();renderPanel();
+}
+$('#ret').onchange=async e=>{
+  S.rid=e.target.value||null;$('#go').disabled=!S.rid||S.inCall;S.ctx=null;S.tools=[];S.order=null;S.placed=null;S.tab='profile';
+  renderTabs();renderPanel();if(!S.rid)return;
+  try{S.ctx=await api('/api/retailers/'+encodeURIComponent(S.rid)+'/context')}catch(x){showErr('Could not load retailer context: '+x.message)}
+  renderTabs();renderPanel();
+};
+$('#lang').onchange=()=>{
+  const l=S.cfg.languages.find(x=>x.key===$('#lang').value),h=$('#langhint');
+  h.hidden=!(l&&!l.voice);
+  if(l&&!l.voice)h.textContent=l.name+' is understood by speech recognition, but Sarvam has no '+l.name+' voice. Replies show as text only'+(S.cfg.assamese_fallback?' (fallback voice: '+S.cfg.assamese_fallback+').':'.');
+};
+
+/* ---------- context panel ---------- */
+const TABS=[['profile','Profile'],['stock','Stock'],['recs','Suggested'],['order','Order'],['tools','Tools']];
+function renderTabs(){
+  const n={order:S.order?.items?.length||0,tools:S.tools.length};
+  $('#tabs').innerHTML=TABS.map(([k,l])=>`<button role="tab" aria-selected="${S.tab===k}" data-k="${k}">${l}${n[k]?`<b>${n[k]}</b>`:''}</button>`).join('');
+  $('#tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{S.tab=b.dataset.k;renderTabs();renderPanel()});
+}
+const KEYS=[['Preferred_Brands','Preferred brands'],['Preferred_Language','Language'],['Preferred_Calling_Window','Call window'],['Cross_Sell_Opportunity','Cross-sell'],['Suggestions','Suggestions'],['Purchase_Frequency_Days','Orders every (days)'],['Typical_Order_Value_INR','Typical order'],['Distributor_ID','Distributor'],['Do_Not_Call_Flag','Do not call']];
+function renderPanel(){
+  const p=$('#panel'),c=S.ctx,t=S.tab;
+  if(t==='tools'){
+    p.innerHTML=S.tools.length?S.tools.map(x=>`<details><summary>Turn ${x.turn} · <b>${esc(x.tool)}</b> · ${x.ms} ms</summary><pre>${esc(JSON.stringify({args:x.args,result:x.result},null,2))}</pre></details>`).join(''):'<p class="none">Tool calls the agent makes during the call appear here.</p>';return;
+  }
+  if(t==='order'){
+    const o=S.order,pl=S.placed;
+    p.innerHTML=(pl?`<div class="placed">Order placed: ${esc(pl.order_id)}</div>`:'')+(o&&o.items.length?`<table><tr><th>Item</th><th class="num">Qty</th><th class="num">Price</th><th class="num">Value</th></tr>${o.items.map(i=>`<tr><td>${esc(i.Product_Name)}<br><span class="none">${esc(i.SKU_ID)}</span></td><td class="num">${esc(i.Quantity)} ${esc(i.Unit)}</td><td class="num">${inr(i.Billing_Price)}</td><td class="num">${inr(i.Quantity*i.Billing_Price)}</td></tr>`).join('')}<tr><td colspan="3"><b>Total</b></td><td class="num"><b>${inr(o.total_value)}</b></td></tr></table>`:(pl?'':'<p class="none">No items yet. Items the agent adds show here live.</p>'));return;
+  }
+  if(!c){p.innerHTML='<p class="none">Select a retailer to see their context.</p>';return}
+  if(t==='profile'){
+    const r=c.retailer,shown=new Set(KEYS.map(k=>k[0]));
+    const w=c.in_window?'<span class="tag ok">Inside call window now</span>':'<span class="tag gold">Outside call window now</span>';
+    p.innerHTML=`<h1>${esc(r.Retailer_Name)}</h1><p class="sub">${esc(r.Retailer_ID)} ${w} ${c.do_not_call?'<span class="tag bad">Do not call</span>':''}</p><h2>Key facts</h2><dl>${KEYS.map(([k,l])=>`<dt>${l}</dt><dd>${esc(r[k])}</dd>`).join('')}</dl><h2>Other fields</h2><dl>${Object.entries(r).filter(([k])=>!shown.has(k)).map(([k,v])=>`<dt>${esc(k.replace(/_/g,' '))}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
+  }else if(t==='stock'){
+    const cols=c.stock.length?Object.keys(c.stock[0]):[];
+    p.innerHTML=c.stock.length?`<p class="sub">Red rows have 5 days of stock or less.</p><table><tr>${cols.map(k=>`<th>${esc(k.replace(/_/g,' '))}</th>`).join('')}</tr>${c.stock.map(r=>`<tr class="${r.Days_of_Stock_Left!=null&&r.Days_of_Stock_Left<=5?'low':''}">${cols.map(k=>`<td>${esc(r[k])}</td>`).join('')}</tr>`).join('')}</table>`:'<p class="none">No stock rows for this retailer.</p>';
+  }else if(t==='recs'){
+    p.innerHTML=c.recommendations?.length?c.recommendations.map(r=>`<div class="card"><b>${esc(r.Product_Name)}</b><span class="sub">${esc(r.Brand)} · ${esc(r.Pack_Size)} · ${inr(r.Billing_Price)} · ${esc(r.Available_Stock)} in stock</span><div style="margin-top:6px">${(r.Reasons||[]).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>`).join(''):'<p class="none">No recommendations available for this retailer.</p>';
+  }
+}
+
+/* ---------- transcript ---------- */
+function addMsg(role,text,meta,tts){
+  $('#empty')?.remove();
+  const i=S.msgs.push({tts})-1,d=document.createElement('div');
+  d.className='msg '+role;d.textContent=text;
+  if(meta||tts){const m=document.createElement('span');m.className='meta';m.innerHTML=(tts?.available?`<button data-i="${i}">Replay</button>`:'')+(tts&&!tts.available&&tts.note?`<span class="warn">${esc(tts.note)} </span>`:'')+esc(meta||'');d.appendChild(m);m.querySelector('button')?.addEventListener('click',()=>{if(S.state==='ready'||S.state==='idle')play(S.msgs[i].tts)})}
+  $('#log').appendChild(d);$('#log').scrollTop=1e9;
+}
+const sec=ms=>ms==null?null:(ms/1000).toFixed(1)+'s';
+function timing(ms){return Object.entries(ms||{}).filter(([,v])=>v!=null).map(([k,v])=>({stt:'Speech',llm:'Agent',tts:'Voice'}[k]||k)+' '+sec(v)).join(' · ')}
+
+/* ---------- audio out ---------- */
+function play(tts){
+  return new Promise(res=>{
+    S.skip=false;if(!tts?.available||!tts.segments?.length)return res();
+    setState('speaking');let i=0;
+    const next=()=>{if(S.skip||i>=tts.segments.length)return res();player.src=`data:${tts.mime};base64,${tts.segments[i++]}`;player.onended=next;player.onerror=next;player.play().catch(next)};
+    next();
+  }).then(()=>{if(S.state==='speaking')setState(S.inCall?'ready':'idle')});
+}
+function skipSpeech(){S.skip=true;player.pause();player.onended&&player.onended()}
+
+/* ---------- mic + silence detection ---------- */
+async function getMic(){
+  if(S.stream)return;
+  S.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});
+  const ac=new (window.AudioContext||window.webkitAudioContext)(),src=ac.createMediaStreamSource(S.stream);
+  S.an=ac.createAnalyser();S.an.fftSize=1024;src.connect(S.an);requestAnimationFrame(meter);
+}
+function meter(){
+  if(!S.an)return;
+  const b=new Uint8Array(S.an.fftSize);S.an.getByteTimeDomainData(b);
+  let s=0;for(const v of b){const x=(v-128)/128;s+=x*x}
+  const rms=Math.sqrt(s/b.length);
+  document.documentElement.style.setProperty('--lvl',S.state==='listening'?Math.min(1,rms*7):0);
+  if(S.state==='listening'){
+    const n=performance.now();
+    if(rms>0.03){S.heard=true;S.last=n}
+    if(S.heard&&n-S.last>1300)stopListening(true);
+    else if(!S.heard&&n-S.t0>15000)stopListening(false);
+    else if(n-S.t0>28000)stopListening(S.heard); // Sarvam REST limit is 30 s
+  }
+  requestAnimationFrame(meter);
+}
+function listen(){
+  if(!S.stream||!S.inCall)return setState('ready');
+  const mime=['audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg;codecs=opus'].find(m=>MediaRecorder.isTypeSupported(m));
+  S.chunks=[];S.heard=false;S.sendIt=false;S.t0=performance.now();S.last=S.t0;
+  S.rec=new MediaRecorder(S.stream,mime?{mimeType:mime}:{});
+  S.rec.ondataavailable=e=>e.data.size&&S.chunks.push(e.data);
+  S.rec.onstop=()=>{
+    const blob=new Blob(S.chunks,{type:S.rec.mimeType||'audio/webm'});
+    if(S.sendIt&&blob.size>1500)return sendAudio(blob);
+    if(S.sendIt)setState('ready'); // clip too short to send
+    if(S.inCall&&S.state==='ready'&&$('#hf').checked)listen();
+  };
+  S.rec.start();setState('listening');
+}
+function stopListening(send){
+  if(S.state!=='listening')return;
+  S.sendIt=send;setState(send?'thinking':'ready');
+  if(S.rec&&S.rec.state!=='inactive')S.rec.stop();
+}
+$('#mic').onclick=()=>{
+  if(S.state==='listening')stopListening(true);
+  else if(S.state==='speaking'){S.wantListen=true;skipSpeech()}
+  else if(S.state==='ready')listen();
+};
+
+/* ---------- turns ---------- */
+function applyTurn(r,startOfCall){
+  S.turn++;
+  (r.trace||[]).forEach(t=>S.tools.push({...t,turn:S.turn}));
+  if(r.pending_order)S.order=r.pending_order;
+  if(r.order_placed)S.placed=r.order_placed;
+  renderTabs();renderPanel();
+  if(!r.success){showErr(r.reason);return false}
+  showErr('');
+  addMsg('agent',r.reply,[r.tts?.language_name,timing(r.ms)].filter(Boolean).join(' · '),r.tts);
+  return true;
+}
+async function afterAgent(r){
+  const g=S.gen;
+  await play(r.tts);
+  if(g!==S.gen||!S.inCall)return;
+  const go=S.wantListen||($('#hf').checked&&!r.order_placed);S.wantListen=false;
+  if(go)listen();else setState('ready');
+}
+async function sendAudio(blob){
+  setState('thinking');
+  const ext=blob.type.includes('mp4')?'mp4':blob.type.includes('ogg')?'ogg':'webm',fd=new FormData();
+  fd.append('retailer_id',S.rid);fd.append('audio',blob,'turn.'+ext);
+  try{
+    const r=await api('/api/call/turn',{body:fd});
+    if(!S.inCall)return;
+    if(r.empty){showErr('');return S.inCall&&$('#hf').checked?listen():setState('ready')}
+    if(r.transcript)addMsg('you',r.transcript,r.detected_language?'Heard as '+r.detected_language:'');
+    if(applyTurn(r))await afterAgent(r);else setState('ready');
+  }catch(e){showErr(e.message);setState('ready')}
+}
+$('#tf').onsubmit=async e=>{
+  e.preventDefault();const t=$('#ti').value.trim();if(!t||!S.inCall)return;
+  S.gen++;S.wantListen=false;
+  if(S.state==='speaking')skipSpeech();
+  if(S.state==='listening'){S.sendIt=false;S.rec.stop()}
+  $('#ti').value='';addMsg('you',t);setState('thinking');
+  try{const r=await api('/api/call/text',{json:{retailer_id:S.rid,text:t}});if(!S.inCall)return;if(applyTurn(r))await afterAgent(r);else setState('ready')}
+  catch(x){showErr(x.message);setState('ready')}
+};
+
+/* ---------- call lifecycle ---------- */
+$('#go').onclick=async()=>{
+  if(S.inCall)return endCall();
+  showErr('');player.src=SILENT;player.play().catch(()=>{}); // unlock audio on this click (Safari)
+  try{await getMic()}catch(e){showErr('Microphone blocked. You can still type, or allow the mic and start again.')}
+  const r0=S.rets.find(x=>x.id===S.rid);
+  S.tools=[];S.order=null;S.placed=null;S.turn=0;S.msgs=[];$('#log').innerHTML='';
+  setState('thinking');$('#go').disabled=true;
+  try{
+    const r=await api('/api/call/start',{json:{retailer_id:S.rid,language:$('#lang').value}});
+    if(!r.success){showErr(r.reason);$('#go').disabled=false;return setState('idle')}
+    S.inCall=true;$('#go').textContent='End call';$('#go').classList.add('end');$('#go').disabled=false;
+    $('#ret').disabled=$('#lang').disabled=true;$('#title').textContent=`${r0.name} · ${r0.id}`;
+    applyTurn(r);await afterAgent(r);
+  }catch(e){showErr(e.message);$('#go').disabled=false;setState('idle')}
+};
+async function endCall(){
+  S.inCall=false;S.gen++;skipSpeech();
+  if(S.rec&&S.rec.state!=='inactive'){S.sendIt=false;S.rec.stop()}
+  try{await api('/api/call/end',{json:{retailer_id:S.rid}})}catch(e){}
+  $('#go').textContent='Start call';$('#go').classList.remove('end');$('#ret').disabled=$('#lang').disabled=false;
+  $('#title').textContent='Call ended';setState('idle');
+}
+init();
+</script>
+</body>
+</html>
