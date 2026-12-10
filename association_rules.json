@@ -1,0 +1,1906 @@
+[
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Aloe Vera",
+      "Saffola Oats",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.186,
+    "lift": 2.326
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Active",
+      "Saffola Honey",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.14,
+    "lift": 2.326
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Aloe Vera",
+      "Saffola Oats",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.14,
+    "lift": 2.326
+  },
+  {
+    "antecedents": [
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream",
+      "Saffola Gold"
+    ],
+    "confidence": 0.098,
+    "lift": 1.961
+  },
+  {
+    "antecedents": [
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine",
+      "Parachute Coconut Oil",
+      "Parachute Hair Cream",
+      "Saffola Gold"
+    ],
+    "confidence": 0.098,
+    "lift": 1.961
+  },
+  {
+    "antecedents": [
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Coconut Oil",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.111,
+    "lift": 1.852
+  },
+  {
+    "antecedents": [
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Aloe Vera",
+      "Parachute Coconut Oil",
+      "Saffola Peanut Butter",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.111,
+    "lift": 1.852
+  },
+  {
+    "antecedents": [
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Aloe Vera",
+      "Parachute Hair Cream",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.093,
+    "lift": 1.852
+  },
+  {
+    "antecedents": [
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Gold",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.091,
+    "lift": 1.818
+  },
+  {
+    "antecedents": [
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Honey",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.091,
+    "lift": 1.818
+  },
+  {
+    "antecedents": [
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Coconut Oil",
+      "Parachute Hair Cream",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.091,
+    "lift": 1.818
+  },
+  {
+    "antecedents": [
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Coconut Oil",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.109,
+    "lift": 1.818
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine",
+      "Saffola Oats",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.16,
+    "lift": 1.778
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Jasmine",
+      "Saffola Oats",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.16,
+    "lift": 1.778
+  },
+  {
+    "antecedents": [
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active",
+      "Saffola Masala Oats"
+    ],
+    "confidence": 0.104,
+    "lift": 1.736
+  },
+  {
+    "antecedents": [
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Honey",
+      "Saffola Masala Oats"
+    ],
+    "confidence": 0.104,
+    "lift": 1.736
+  },
+  {
+    "antecedents": [
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Hair Cream",
+      "Saffola Honey",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.104,
+    "lift": 1.736
+  },
+  {
+    "antecedents": [
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream",
+      "Saffola Gold"
+    ],
+    "confidence": 0.137,
+    "lift": 1.716
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Jasmine",
+      "Saffola Oats",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.12,
+    "lift": 1.714
+  },
+  {
+    "antecedents": [
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Parachute Hair Cream",
+      "Saffola Active",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.116,
+    "lift": 1.661
+  },
+  {
+    "antecedents": [
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Parachute Hair Cream",
+      "Saffola Masala Oats",
+      "Saffola Peanut Butter",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.116,
+    "lift": 1.661
+  },
+  {
+    "antecedents": [
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Nihar Naturals Coconut Oil",
+      "Parachute Coconut Oil",
+      "Parachute Hair Cream",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.116,
+    "lift": 1.661
+  },
+  {
+    "antecedents": [
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Saffola Masala Oats",
+      "Saffola Oats",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.098,
+    "lift": 1.634
+  },
+  {
+    "antecedents": [
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Aloe Vera",
+      "Saffola Gold",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.098,
+    "lift": 1.634
+  },
+  {
+    "antecedents": [
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Aloe Vera",
+      "Saffola Masala Oats",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.098,
+    "lift": 1.634
+  },
+  {
+    "antecedents": [
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Nihar Naturals Coconut Oil",
+      "Parachute Coconut Oil",
+      "Saffola Gold",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.145,
+    "lift": 1.616
+  },
+  {
+    "antecedents": [
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine",
+      "Parachute Coconut Oil",
+      "Saffola Gold",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.109,
+    "lift": 1.558
+  },
+  {
+    "antecedents": [
+      "Livon Serum"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Hair Cream",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.145,
+    "lift": 1.449
+  },
+  {
+    "antecedents": [
+      "Livon Serum"
+    ],
+    "consequents": [
+      "Parachute Hair Cream",
+      "Saffola Honey",
+      "Saffola Masala Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.116,
+    "lift": 1.449
+  },
+  {
+    "antecedents": [
+      "Livon Serum"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Parachute Hair Cream",
+      "Saffola Honey",
+      "Saffola Masala Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.116,
+    "lift": 1.449
+  },
+  {
+    "antecedents": [
+      "Saffola Gold"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Aloe Vera",
+      "Parachute Coconut Oil",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.07,
+    "lift": 1.408
+  },
+  {
+    "antecedents": [
+      "Nihar Naturals Coconut Oil"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Active",
+      "Saffola Honey",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.064,
+    "lift": 1.282
+  },
+  {
+    "antecedents": [
+      "Nihar Naturals Coconut Oil"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Active",
+      "Saffola Masala Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.064,
+    "lift": 1.282
+  },
+  {
+    "antecedents": [
+      "Nihar Naturals Coconut Oil"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Hair Cream",
+      "Saffola Honey",
+      "Saffola Oats"
+    ],
+    "confidence": 0.064,
+    "lift": 1.282
+  },
+  {
+    "antecedents": [
+      "Saffola Oats"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "confidence": 0.21,
+    "lift": 1.235
+  },
+  {
+    "antecedents": [
+      "Saffola Oats"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Coconut Oil",
+      "Saffola Active"
+    ],
+    "confidence": 0.173,
+    "lift": 1.235
+  },
+  {
+    "antecedents": [
+      "Saffola Oats"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Saffola Active",
+      "Saffola Gold",
+      "Saffola Masala Oats"
+    ],
+    "confidence": 0.148,
+    "lift": 1.235
+  },
+  {
+    "antecedents": [
+      "Saffola Gold"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Coconut Oil",
+      "Saffola Masala Oats",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.099,
+    "lift": 1.232
+  },
+  {
+    "antecedents": [
+      "Saffola Gold"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Active",
+      "Saffola Masala Oats",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.099,
+    "lift": 1.232
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.833,
+    "lift": 1.736
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Honey",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.833,
+    "lift": 1.736
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.9,
+    "lift": 1.636
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine"
+    ],
+    "confidence": 0.688,
+    "lift": 1.599
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Saffola Masala Oats"
+    ],
+    "confidence": 0.857,
+    "lift": 1.587
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.75,
+    "lift": 1.562
+  },
+  {
+    "antecedents": [
+      "Parachute Hair Cream",
+      "Saffola Honey",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.75,
+    "lift": 1.562
+  },
+  {
+    "antecedents": [
+      "Saffola Honey",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine"
+    ],
+    "confidence": 0.667,
+    "lift": 1.55
+  },
+  {
+    "antecedents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine"
+    ],
+    "confidence": 0.667,
+    "lift": 1.55
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Gold",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.727,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Honey",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.833,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream",
+      "Saffola Gold"
+    ],
+    "consequents": [
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.769,
+    "lift": 1.508
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera"
+    ],
+    "confidence": 0.75,
+    "lift": 1.5
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Saffola Honey",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.353,
+    "lift": 2.941
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Oats",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.417,
+    "lift": 2.315
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.375,
+    "lift": 2.206
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Saffola Oats",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.455,
+    "lift": 2.165
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.346,
+    "lift": 2.163
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.333,
+    "lift": 2.083
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.31,
+    "lift": 2.069
+  },
+  {
+    "antecedents": [
+      "Saffola Honey",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Hair Cream",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.304,
+    "lift": 2.029
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.375,
+    "lift": 1.974
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.647,
+    "lift": 1.961
+  },
+  {
+    "antecedents": [
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "confidence": 0.333,
+    "lift": 1.961
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.333,
+    "lift": 1.961
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.312,
+    "lift": 1.953
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.385,
+    "lift": 1.923
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.308,
+    "lift": 1.923
+  },
+  {
+    "antecedents": [
+      "Parachute Hair Cream",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Peanut Butter",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.304,
+    "lift": 1.902
+  },
+  {
+    "antecedents": [
+      "Saffola Honey",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Peanut Butter",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.304,
+    "lift": 1.902
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.333,
+    "lift": 1.852
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Oats",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.333,
+    "lift": 1.852
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.5,
+    "lift": 1.852
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.407,
+    "lift": 1.852
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.529,
+    "lift": 1.826
+  },
+  {
+    "antecedents": [
+      "Saffola Honey",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Coconut Oil",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.435,
+    "lift": 1.812
+  },
+  {
+    "antecedents": [
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine",
+      "Saffola Oats"
+    ],
+    "confidence": 0.323,
+    "lift": 1.792
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.375,
+    "lift": 1.786
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.409,
+    "lift": 1.779
+  },
+  {
+    "antecedents": [
+      "Saffola Active",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.3,
+    "lift": 1.765
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.458,
+    "lift": 1.763
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Aloe Vera",
+      "Saffola Oats"
+    ],
+    "confidence": 0.458,
+    "lift": 1.763
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.423,
+    "lift": 1.763
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Active",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.333,
+    "lift": 1.754
+  },
+  {
+    "antecedents": [
+      "Saffola Honey",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Parachute Hair Cream",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.348,
+    "lift": 1.739
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Oats",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.409,
+    "lift": 1.705
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.37,
+    "lift": 1.684
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Honey",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.353,
+    "lift": 1.681
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Saffola Gold",
+      "Saffola Honey",
+      "Saffola Oats"
+    ],
+    "confidence": 0.353,
+    "lift": 1.681
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Saffola Active",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.333,
+    "lift": 1.667
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.364,
+    "lift": 1.653
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine",
+      "Saffola Oats"
+    ],
+    "confidence": 0.379,
+    "lift": 1.649
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.312,
+    "lift": 1.645
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Oats",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.345,
+    "lift": 1.642
+  },
+  {
+    "antecedents": [
+      "Saffola Masala Oats",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Coconut Oil",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.393,
+    "lift": 1.637
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Gold",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.455,
+    "lift": 1.623
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Parachute Advansed Aloe Vera"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.324,
+    "lift": 1.618
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.5,
+    "lift": 1.613
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Saffola Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.5,
+    "lift": 1.613
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Coconut Oil",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.5,
+    "lift": 1.613
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Coconut Oil",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.5,
+    "lift": 1.613
+  },
+  {
+    "antecedents": [
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "confidence": 0.355,
+    "lift": 1.613
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Oats"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Aloe Vera",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.306,
+    "lift": 1.608
+  },
+  {
+    "antecedents": [
+      "Saffola Honey",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Masala Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.304,
+    "lift": 1.602
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.667,
+    "lift": 1.587
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.333,
+    "lift": 1.587
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Aloe Vera",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.333,
+    "lift": 1.587
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Saffola Oats",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.333,
+    "lift": 1.587
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.412,
+    "lift": 1.584
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Nihar Naturals Coconut Oil",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.364,
+    "lift": 1.581
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Saffola Gold",
+      "Saffola Oats",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.364,
+    "lift": 1.581
+  },
+  {
+    "antecedents": [
+      "Parachute Hair Cream",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Masala Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.348,
+    "lift": 1.581
+  },
+  {
+    "antecedents": [
+      "Saffola Honey",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Hair Cream",
+      "Saffola Masala Oats"
+    ],
+    "confidence": 0.348,
+    "lift": 1.581
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Masala Oats",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.316,
+    "lift": 1.579
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.409,
+    "lift": 1.573
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Coconut Oil",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.346,
+    "lift": 1.573
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Parachute Hair Cream",
+      "Saffola Masala Oats"
+    ],
+    "confidence": 0.393,
+    "lift": 1.571
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Honey",
+      "Saffola Masala Oats"
+    ],
+    "confidence": 0.345,
+    "lift": 1.567
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine"
+    ],
+    "confidence": 0.423,
+    "lift": 1.567
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.407,
+    "lift": 1.567
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Saffola Oats",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.375,
+    "lift": 1.562
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Coconut Oil",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.375,
+    "lift": 1.562
+  },
+  {
+    "antecedents": [
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.344,
+    "lift": 1.562
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Masala Oats"
+    ],
+    "consequents": [
+      "Saffola Active",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.312,
+    "lift": 1.562
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Masala Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.421,
+    "lift": 1.559
+  },
+  {
+    "antecedents": [
+      "Saffola Active",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Nihar Naturals Coconut Oil",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.357,
+    "lift": 1.553
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Saffola Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.636,
+    "lift": 1.552
+  },
+  {
+    "antecedents": [
+      "Saffola Oats",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "confidence": 0.341,
+    "lift": 1.552
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Saffola Honey",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.353,
+    "lift": 1.535
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Oats",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.444,
+    "lift": 1.533
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.444,
+    "lift": 1.533
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine"
+    ],
+    "confidence": 0.414,
+    "lift": 1.533
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Coconut Oil",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.429,
+    "lift": 1.531
+  },
+  {
+    "antecedents": [
+      "Saffola Honey",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Parachute Hair Cream",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.304,
+    "lift": 1.522
+  },
+  {
+    "antecedents": [
+      "Parachute Hair Cream",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.517,
+    "lift": 1.521
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Hair Cream",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.441,
+    "lift": 1.521
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Honey",
+      "Saffola Oats"
+    ],
+    "confidence": 0.471,
+    "lift": 1.518
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Coconut Oil",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.364,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Peanut Butter"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Nihar Naturals Coconut Oil",
+      "Parachute Advansed Aloe Vera"
+    ],
+    "confidence": 0.333,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Livon Serum",
+      "Saffola Active"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Saffola Peanut Butter",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.333,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Set Wet Deodorant",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Saffola Active",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.333,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Hair Cream",
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Honey",
+      "Saffola Masala Oats"
+    ],
+    "confidence": 0.333,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Oats",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.5,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Coconut Oil",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream"
+    ],
+    "confidence": 0.333,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Saffola Honey"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Saffola Peanut Butter",
+      "Set Wet Deodorant"
+    ],
+    "confidence": 0.333,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Jasmine",
+      "Parachute Hair Cream"
+    ],
+    "consequents": [
+      "Parachute Coconut Oil",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.682,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Parachute Advansed Jasmine"
+    ],
+    "consequents": [
+      "Nihar Naturals Coconut Oil",
+      "Saffola Oats",
+      "Set Wet Hair Gel"
+    ],
+    "confidence": 0.409,
+    "lift": 1.515
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Hair Gel"
+    ],
+    "consequents": [
+      "Livon Serum",
+      "Parachute Advansed Jasmine",
+      "Saffola Oats"
+    ],
+    "confidence": 0.346,
+    "lift": 1.505
+  },
+  {
+    "antecedents": [
+      "Parachute Advansed Aloe Vera",
+      "Set Wet Deodorant"
+    ],
+    "consequents": [
+      "Saffola Masala Oats",
+      "Saffola Peanut Butter"
+    ],
+    "confidence": 0.421,
+    "lift": 1.504
+  }
+]
